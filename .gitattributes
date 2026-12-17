@@ -1,0 +1,7 @@
+# Check text files out with LF line endings on every platform (including
+# Windows), so Prettier and the format check see the same files everywhere.
+* text=auto eol=lf
+
+# Binary files: never convert line endings
+*.png binary
+*.woff2 binary
