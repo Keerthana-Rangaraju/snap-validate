@@ -3,8 +3,8 @@ const { safeRegexTestSync } = require('../utils/safeRegex');
 
 const zipRegex = {
   us: /^\d{5}(-\d{4})?$/,
+  uk: /^[A-PR-UWYZ](?:\d(?:\d|[A-HJKPSTUW])?|[A-HK-Y]\d(?:\d|[ABEHMNPRVWXY])?) ?\d[ABD-HJLNP-UW-Z]{2}$/i,
   ca: /^[ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z][ -]?\d[ABCEGHJ-NPRSTV-Z]\d$/i,
-  uk: /^[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}$/i,
   de: /^\d{5}$/,
   in: /^[1-9]\d{5}$/,
   au: /^\d{4}$/,
