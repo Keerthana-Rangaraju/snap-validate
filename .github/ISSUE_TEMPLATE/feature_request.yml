@@ -58,8 +58,8 @@ body:
   - type: textarea
     id: proposal
     attributes:
-      label: Proposed API
-      description: How would you like to use the feature? It is formatted as JavaScript automatically.
+      label: Code to reproduce or proposed API
+      description: Code that shows what you can't do today, or how you would like to use the feature. It is formatted as JavaScript automatically.
       render: javascript
       placeholder: |
         const { validators } = require('snap-validate');
@@ -79,8 +79,8 @@ body:
   - type: textarea
     id: actual
     attributes:
-      label: Current result
-      description: What happens today when you try this (an error, a workaround you use, or "not possible").
+      label: Actual result
+      description: What happens today when you run the code above (an error, a workaround you use, or "not possible").
     validations:
       required: true
 
